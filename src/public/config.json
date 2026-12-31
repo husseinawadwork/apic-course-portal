@@ -1,0 +1,14 @@
+{
+  "dataApiHostName": "apic-course-central.data.australiaeast.azure-apicenter.ms",
+  "title": "Contoso Self-Hosted Portal",
+  "authentication": {
+      "clientId": "318a5225-12e8-4196-bca5-18113c91497d",
+      "tenantId": "a6522955-d2ae-469d-866d-ab739a035ba0",
+      "scopes": ["https://azure-apicenter.net/Data.Read.All"],
+      "authority": "https://login.microsoftonline.com/"
+  },
+  "mcp": {
+      "useCorsProxy": false,
+      "enableEntraIdAuth": false
+  }
+}
